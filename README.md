@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This project is no longer maintained and the repository has been archived.**
+> It depends on outdated libraries (including Newtonsoft.Json 10.0.3, affected by GHSA-5crp-9r3c-p9vr) and is provided as-is for reference only.
+
 # MarketingListManager
 A Marketing List Manager plugin for the [XrmToolbox](http://www.xrmtoolbox.com/) by [Tanguy Touzard](https://github.com/MscrmTools).
 
